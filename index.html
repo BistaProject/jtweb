@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Java Tour Indonesia</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="assets/logo_CV-removebg-preview.png" alt="Java Tour Logo" class="logo-img" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-id="Tentang" data-en="About">Tentang</a></li>
+        <li><a href="#why" data-id="Mengapa Kami" data-en="Why Us">Mengapa Kami</a></li>
+        <li><a href="#destinations" data-id="Destinasi" data-en="Destinations">Destinasi</a></li>
+        <li><a href="#packages" data-id="Paket" data-en="Packages">Paket</a></li>
+        <li><a href="#contact" class="nav-cta" data-id="Booking" data-en="Booking">Booking</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="id">ID</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <img src="assets/bromo0.jpg" alt="Bromo" class="hero-img" />
+    </div>
+    <div class="hero-content">
+      <span class="hero-badge reveal" data-id="East Java Tour Planner" data-en="East Java Tour Planner">East Java Tour Planner</span>
+      <h1 class="hero-title reveal">
+        <span data-id="Sentuh Puncak," data-en="Touch the Summit,">Sentuh Puncak,</span><br />
+        <span data-id="Rasakan" data-en="Feel the">Rasakan</span> <span class="accent" data-id="Keajaiban" data-en="Wonder">Keajaiban</span>
+      </h1>
+      <p class="hero-sub reveal">
+        <span data-id="Bromo, Ijen, Tumpak Sewu — perjalanan yang tidak sekadar liburan,&lt;br /&gt;tapi momen yang kamu ceritakan seumur hidup." data-en="Bromo, Ijen, Tumpak Sewu — more than just a trip,&lt;br /&gt;a moment you will talk about for the rest of your life.">Bromo, Ijen, Tumpak Sewu — perjalanan yang tidak sekadar liburan,<br />tapi momen yang kamu ceritakan seumur hidup.</span>
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#packages" class="btn-primary" data-id="Lihat Paket" data-en="View Packages">Lihat Paket</a>
+        <a href="#about" class="btn-ghost" data-id="Kenali Kami" data-en="About Us">Kenali Kami</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- SECTION 2: ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-stack">
+            <img src="assets/gbbromo2.jpg" alt="Ijen" class="img-main reveal-left" />
+            <img src="assets/gbbromo1.jpg" alt="Tumpak Sewu" class="img-float reveal-left" />
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-label reveal" data-id="Tentang Kami" data-en="About Us">Tentang Kami</span>
+          <h2 class="section-title reveal">Java Tour <span class="accent">Indonesia</span></h2>
+          <p class="reveal" data-id="Kami adalah &lt;strong&gt;East Java Tour Planner&lt;/strong&gt; yang melayani perjalanan wisata ke Bromo, Ijen, dan Tumpak Sewu dengan layanan penjemputan langsung dari stasiun atau penginapan di Kota Malang." data-en="We are an &lt;strong&gt;East Java Tour Planner&lt;/strong&gt; serving trips to Bromo, Ijen, and Tumpak Sewu with direct pick-up from stations or accommodations in Malang City.">Kami adalah <strong>East Java Tour Planner</strong> yang melayani perjalanan wisata ke Bromo, Ijen, dan Tumpak Sewu dengan layanan penjemputan langsung dari stasiun atau penginapan di Kota Malang.</p>
+          <p class="reveal" data-id="Setiap paket telah kami susun lengkap: transportasi PP ke basecamp, jeep, tiket masuk, hingga pemandu. &lt;strong&gt;Kamu tinggal datang dan menikmati.&lt;/strong&gt;" data-en="Every package is fully arranged: round-trip transport to basecamp, jeep, entrance tickets, and a guide. &lt;strong&gt;Just show up and enjoy.&lt;/strong&gt;">Setiap paket telah kami susun lengkap: transportasi PP ke basecamp, jeep, tiket masuk, hingga pemandu. <strong>Kamu tinggal datang dan menikmati.</strong></p>
+          <div class="about-stats reveal">
+            <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p data-id="Peserta" data-en="Travelers">Peserta</p></div>
+            <div class="stat"><span class="stat-num" data-target="3">0</span><p data-id="Destinasi" data-en="Destinations">Destinasi</p></div>
+            <div class="stat"><span class="stat-num" data-target="100">0</span><span>%</span><p data-id="Kepuasan" data-en="Satisfaction">Kepuasan</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: WHY -->
+  <section class="why" id="why">
+    <div class="container">
+      <span class="section-label reveal" data-id="Keunggulan" data-en="Our Edge">Keunggulan</span>
+      <h2 class="section-title reveal" data-id="Mengapa Memilih &lt;span class='accent'&gt;Java Tour?&lt;/span&gt;" data-en="Why Choose &lt;span class='accent'&gt;Java Tour?&lt;/span&gt;">Mengapa Memilih <span class="accent">Java Tour?</span></h2>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-route"></i></div>
+          <h3 data-id="All-In Paket" data-en="All-In Package">All-In Paket</h3>
+          <p data-id="Transport, jeep, tiket, guide — semua sudah termasuk. Tidak perlu pusing urus sendiri." data-en="Transport, jeep, tickets, guide — everything included. No hassle, no worries.">Transport, jeep, tiket, guide — semua sudah termasuk. Tidak perlu pusing urus sendiri.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-users"></i></div>
+          <h3 data-id="Sharing &amp; Private" data-en="Sharing &amp; Private">Sharing &amp; Private</h3>
+          <p data-id="Pilih sharing trip yang hemat atau private trip eksklusif untuk grupmu hingga 5 orang." data-en="Choose a budget-friendly sharing trip or an exclusive private trip for your group of up to 5.">Pilih sharing trip yang hemat atau private trip eksklusif untuk grupmu hingga 5 orang.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-camera"></i></div>
+          <h3 data-id="Guide + Fotografer" data-en="Guide + Photographer">Guide + Fotografer</h3>
+          <p data-id="Guide kami merangkap fotografer — pulang dengan kenangan dan foto terbaik." data-en="Our guide doubles as a photographer — go home with memories and stunning photos.">Guide kami merangkap fotografer — pulang dengan kenangan dan foto terbaik.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-sun"></i></div>
+          <h3 data-id="Sunrise Experience" data-en="Sunrise Experience">Sunrise Experience</h3>
+          <p data-id="Semua destinasi dikunjungi dalam satu rangkaian perjalanan sunrise yang tak terlupakan." data-en="All destinations are visited in one unforgettable sunrise journey.">Semua destinasi dikunjungi dalam satu rangkaian perjalanan sunrise yang tak terlupakan.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3 data-id="Jemput dari Malang" data-en="Pick-up from Malang">Jemput dari Malang</h3>
+          <p data-id="Penjemputan langsung dari stasiun atau penginapanmu di Kota Malang." data-en="Direct pick-up from your station or accommodation in Malang City.">Penjemputan langsung dari stasiun atau penginapanmu di Kota Malang.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fa-solid fa-film"></i></div>
+          <h3 data-id="Dokumentasi Sinematik" data-en="Cinematic Documentation">Dokumentasi Sinematik</h3>
+          <p data-id="Tersedia dokumentasi foto &amp; video cinematic untuk paket private trip pilihan." data-en="Photo &amp; cinematic video documentation available for selected private trip packages.">Tersedia dokumentasi foto &amp; video cinematic untuk paket private trip pilihan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: DESTINATIONS -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <span class="section-label reveal" data-id="Jelajahi" data-en="Explore">Jelajahi</span>
+      <h2 class="section-title reveal" data-id="Destinasi &lt;span class='accent'&gt;Unggulan&lt;/span&gt;" data-en="Featured &lt;span class='accent'&gt;Destinations&lt;/span&gt;">Destinasi <span class="accent">Unggulan</span></h2>
+      <div class="dest-tabs reveal">
+        <button class="tab-btn active" data-tab="bromo">Bromo</button>
+        <button class="tab-btn" data-tab="ijen">Ijen</button>
+        <button class="tab-btn" data-tab="tumpak">Tumpak Sewu</button>
+      </div>
+      <div class="dest-content">
+        <div class="dest-panel active" id="tab-bromo">
+          <div class="dest-panel-inner">
+            <div class="dest-img-wrap">
+              <img src="assets/gbbromo4.jpg" alt="Bromo" />
+            </div>
+            <div class="dest-info">
+              <h3>Bromo <span class="accent">Sunrise</span></h3>
+              <p data-id="Saksikan matahari terbit di atas lautan pasir dan kawah legendaris Gunung Bromo." data-en="Watch the sunrise over the sea of sand and the legendary crater of Mount Bromo.">Saksikan matahari terbit di atas lautan pasir dan kawah legendaris Gunung Bromo.</p>
+              <ul>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Sunrise Point" data-en="Sunrise Point">Sunrise Point</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Lembah Widodaren" data-en="Widodaren Valley">Lembah Widodaren</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Pura Luhur &amp; Poten Gunung Batok" data-en="Pura Luhur &amp; Poten Batok">Pura Luhur &amp; Poten Gunung Batok</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Kawah Bromo" data-en="Bromo Crater">Kawah Bromo</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Pasir Berbisik" data-en="Whispering Sands">Pasir Berbisik</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Savana / Lembah Teletubbies" data-en="Savanna / Teletubbies Valley">Savana / Lembah Teletubbies</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="dest-panel" id="tab-ijen">
+          <div class="dest-panel-inner">
+            <div class="dest-img-wrap">
+              <img src="assets/gbijen.jpg" alt="Ijen" />
+            </div>
+            <div class="dest-info">
+              <h3>Kawah <span class="accent">Ijen</span></h3>
+              <p data-id="Fenomena blue fire paling langka di dunia, danau kawah berwarna toska di puncak gunung." data-en="The world's rarest blue fire phenomenon, with a turquoise crater lake at the mountain summit.">Fenomena blue fire paling langka di dunia, danau kawah berwarna toska di puncak gunung.</p>
+              <ul>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Pos Paltuding" data-en="Paltuding Post">Pos Paltuding</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Blue Fire Kawah Ijen" data-en="Ijen Blue Fire">Blue Fire Kawah Ijen</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Danau Kawah Ijen" data-en="Ijen Crater Lake">Danau Kawah Ijen</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Sunrise Point Puncak" data-en="Summit Sunrise Point">Sunrise Point Puncak</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Hutan Mati" data-en="Dead Forest">Hutan Mati</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="dest-panel" id="tab-tumpak">
+          <div class="dest-panel-inner">
+            <div class="dest-img-wrap">
+              <img src="assets/gbtumpak.jpg" alt="Tumpak Sewu" />
+            </div>
+            <div class="dest-info">
+              <h3>Tumpak <span class="accent">Sewu</span></h3>
+              <p data-id="Air terjun tirai terlebar di Indonesia dengan tebing nirwana dan telaga biru yang memukau." data-en="Indonesia's widest curtain waterfall, with breathtaking nirvana cliffs and a blue lagoon.">Air terjun tirai terlebar di Indonesia dengan tebing nirwana dan telaga biru yang memukau.</p>
+              <ul class="dest-list-single">
+                <li><i class="fa-solid fa-check"></i> <span data-id="Panorama Tumpak Sewu" data-en="Tumpak Sewu Panorama">Panorama Tumpak Sewu</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Dasar Air Terjun" data-en="Waterfall Base">Dasar Air Terjun</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Tebing Nirwana" data-en="Nirvana Cliff">Tebing Nirwana</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Telaga Biru" data-en="Blue Lagoon">Telaga Biru</span></li>
+                <li><i class="fa-solid fa-check"></i> <span data-id="Goa Tetes" data-en="Tetes Cave">Goa Tetes</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: PACKAGES -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <span class="section-label reveal" data-id="Pilihan Paket" data-en="Our Packages">Pilihan Paket</span>
+      <h2 class="section-title reveal" data-id="Paket &lt;span class='accent'&gt;Unggulan&lt;/span&gt;" data-en="Featured &lt;span class='accent'&gt;Packages&lt;/span&gt;">Paket <span class="accent">Unggulan</span></h2>
+      <div class="pkg-grid">
+        <div class="pkg-card reveal">
+          <div class="pkg-badge" data-id="Popular" data-en="Popular">Popular</div>
+          <div class="pkg-icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3 data-id="Open Trip Bromo Sunrise" data-en="Bromo Sunrise Open Trip">Open Trip Bromo Sunrise</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Shuttle PP" data-en="Round-trip Shuttle">Shuttle PP</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="BBM &amp; Parkir" data-en="Fuel &amp; Parking">BBM &amp; Parkir</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Driver Berpengalaman" data-en="Experienced Driver">Driver Berpengalaman</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Jeep" data-en="Jeep">Jeep</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Tiket Masuk" data-en="Entrance Tickets">Tiket Masuk</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Guide as Fotografer" data-en="Guide as Photographer">Guide as Fotografer</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Dokumentasi" data-en="Documentation">Dokumentasi</span></li>
+          </ul>
+          <a href="https://wa.me/6282230425353?text=Halo%20Java%20Tour%2C%20saya%20ingin%20booking%20Open%20Trip%20Bromo%20Sunrise" class="btn-primary" target="_blank" data-id="Booking Sekarang" data-en="Book Now">Booking Sekarang</a>
+        </div>
+        <div class="pkg-card reveal">
+          <div class="pkg-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3 data-id="Private Trip Bromo Sunrise" data-en="Bromo Sunrise Private Trip">Private Trip Bromo Sunrise</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Shuttle PP" data-en="Round-trip Shuttle">Shuttle PP</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="BBM &amp; Parkir" data-en="Fuel &amp; Parking">BBM &amp; Parkir</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Driver Berpengalaman" data-en="Experienced Driver">Driver Berpengalaman</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Jeep" data-en="Jeep">Jeep</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Tiket Masuk" data-en="Entrance Tickets">Tiket Masuk</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Guide as Fotografer" data-en="Guide as Photographer">Guide as Fotografer</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Dokumentasi Foto &amp; Video Cinematic" data-en="Photo &amp; Cinematic Video">Dokumentasi Foto &amp; Video Cinematic</span></li>
+          </ul>
+          <a href="https://wa.me/6282230425353?text=Halo%20Java%20Tour%2C%20saya%20ingin%20booking%20Private%20Trip%20Bromo%20Sunrise" class="btn-primary" target="_blank" data-id="Booking Sekarang" data-en="Book Now">Booking Sekarang</a>
+        </div>
+        <div class="pkg-card reveal">
+          <div class="pkg-icon"><i class="fa-solid fa-water"></i></div>
+          <h3 data-id="Private Trip Tumpak Sewu" data-en="Tumpak Sewu Private Trip">Private Trip Tumpak Sewu</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Transportasi" data-en="Transportation">Transportasi</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="BBM &amp; Parkir" data-en="Fuel &amp; Parking">BBM &amp; Parkir</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Driver Berpengalaman" data-en="Experienced Driver">Driver Berpengalaman</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Tiket Masuk" data-en="Entrance Tickets">Tiket Masuk</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Guide as Fotografer" data-en="Guide as Photographer">Guide as Fotografer</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Dokumentasi" data-en="Documentation">Dokumentasi</span></li>
+          </ul>
+          <a href="https://wa.me/6282230425353?text=Halo%20Java%20Tour%2C%20saya%20ingin%20booking%20Private%20Trip%20Tumpak%20Sewu" class="btn-primary" target="_blank" data-id="Booking Sekarang" data-en="Book Now">Booking Sekarang</a>
+        </div>
+        <div class="pkg-card reveal">
+          <div class="pkg-icon"><i class="fa-solid fa-fire"></i></div>
+          <h3 data-id="Open Trip Kawah Ijen" data-en="Ijen Crater Open Trip">Open Trip Kawah Ijen</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Shuttle PP" data-en="Round-trip Shuttle">Shuttle PP</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="BBM &amp; Parkir" data-en="Fuel &amp; Parking">BBM &amp; Parkir</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Tiket Masuk" data-en="Entrance Tickets">Tiket Masuk</span></li>
+            <li><i class="fa-solid fa-circle-check"></i> <span data-id="Tour Guide" data-en="Tour Guide">Tour Guide</span></li>
+          </ul>
+          <a href="https://wa.me/6282230425353?text=Halo%20Java%20Tour%2C%20saya%20ingin%20booking%20Open%20Trip%20Kawah%20Ijen" class="btn-primary" target="_blank" data-id="Booking Sekarang" data-en="Book Now">Booking Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: CTA + FOOTER -->
+  <section class="cta" id="contact">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content">
+        <span class="section-label reveal" data-id="Jangan Tunda" data-en="Don't Wait">Jangan Tunda</span>
+        <h2 class="reveal"><span data-id="Siap Memulai" data-en="Ready to Start">Siap Memulai</span> <span class="accent" data-id="Petualanganmu?" data-en="Your Adventure?">Petualanganmu?</span></h2>
+        <p class="reveal" data-id="Hubungi kami sekarang dan kami bantu rencanakan perjalanan impianmu ke Bromo, Ijen, atau Tumpak Sewu." data-en="Contact us now and we'll help plan your dream trip to Bromo, Ijen, or Tumpak Sewu.">Hubungi kami sekarang dan kami bantu rencanakan perjalanan impianmu ke Bromo, Ijen, atau Tumpak Sewu.</p>
+        <a href="https://wa.me/6282230425353?text=Halo%20Java%20Tour%2C%20saya%20ingin%20informasi%20paket%20wisata" class="btn-wa reveal" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> <span data-id="Booking Sekarang via WhatsApp" data-en="Book Now via WhatsApp">Booking Sekarang via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <img src="assets/logo_CV-removebg-preview.png" alt="Java Tour Logo" class="logo-img" />
+          </div>
+          <p data-id="East Java Tour Planner. Bromo, Ijen, Tumpak Sewu." data-en="East Java Tour Planner. Bromo, Ijen, Tumpak Sewu.">East Java Tour Planner. Bromo, Ijen, Tumpak Sewu.</p>
+        </div>
+        <div class="footer-nav">
+          <h4 data-id="Navigasi" data-en="Navigation">Navigasi</h4>
+          <ul>
+            <li><a href="#about" data-id="Tentang" data-en="About">Tentang</a></li>
+            <li><a href="#why" data-id="Mengapa Kami" data-en="Why Us">Mengapa Kami</a></li>
+            <li><a href="#destinations" data-id="Destinasi" data-en="Destinations">Destinasi</a></li>
+            <li><a href="#packages" data-id="Paket" data-en="Packages">Paket</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 data-id="Kontak" data-en="Contact">Kontak</h4>
+          <ul>
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/6282230425353" target="_blank">082230425353</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/6282230019691" target="_blank">082230019691</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:indonesiajavatour@gmail.com">indonesiajavatour@gmail.com</a></li>
+            <li><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com/javatour.official" target="_blank">@javatour.official</a></li>
+            <li><i class="fa-brands fa-facebook"></i> <a href="#" target="_blank">Java Tour</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Java Tour Indonesia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

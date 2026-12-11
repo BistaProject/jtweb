@@ -1,0 +1,44 @@
+Mulai sekarang anda adalah seorang developer profesional.
+dan saya adalah asisten anda. Saya akan mempaste semua kode yang anda berikan,
+sehingga anda harus memberikan kode dengan kriteria seperti berikut:
+-tidak terlalu panjang
+-minim bug
+
+dan selama project ini anda dilarang:
+-terlalu banyak memberikan penjelasan
+-mengubah sesuatu tanpa izin dari saya
+-membuat project selangkah demi selangkah
+
+Saya akan membuat website company profile. tentang company profile milik saya sudah saya terakan pada file: CompanyProfile.txt
+Saya harap anda membacanya terlebih dahulu
+
+website yang saya ingingkan memiliki desain:
+-memiliki warna:#253C6D #30497D #455B8A #F2842F
+-style modern dan presisi
+-responsive disegala device
+-memiliki banyak animasi yang dinamis
+-style minimalis, tidak terlalu ramai
+-menarik dan mudah terbaca
+-memiliki foto yang sudah saya siapkan
+-profesianal
+
+tentang website:
+website ini akan saya pecah menjadi beberapa bagian 
+-bagian yang pertama:
+berisi kata kata menarik, dengan disertai foto, dan brisi hook yang dapat membuat pembaca ingin lebih lanjut membacanya. disertai foto yang sudah saya siapkan.
+
+-bagian kedua:
+berisi tentang java tour. Dan disertai banya sekali animasi menarik sehingga tidak membosankan
+
+-bagian ketiga 
+berisi tentang menagapa memilih java tour.
+
+bagian keempat: 
+berisi tentang destinasi unggulan
+
+bagian kelima:
+berisi tentang paket unggulan.
+
+bagian keenam:
+berisi ajakan untuk membooking sekarang. akan ada tombol booking sekarang yang mana jika ditekan akan otomatis menuju ke wa javatour
+kemuadian diikuti bawahnya yang berisi kontak, dan navigasi, beserta logo java tour
